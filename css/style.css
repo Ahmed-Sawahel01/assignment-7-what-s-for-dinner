@@ -1,0 +1,135 @@
+:root {
+  --bs-body-font-family: "Poppins", sans-serif;
+  --orange: #ea580c;
+  --red: #dc2626;
+}
+
+body {
+  background: linear-gradient(to bottom right, #fff7ed, #fffbeb, #fefce8);
+}
+
+header {
+  --bs-border-color: #ffedd5;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(to bottom right, var(--orange), var(--red));
+}
+
+.navbar {
+  --bs-navbar-hover-color: var(--orange);
+}
+.navbar .nav-link:hover {
+  color: var(--orange) !important;
+}
+
+.navbar-toggler {
+  color: #4b5563;
+}
+.navbar-toggler:hover {
+  color: var(--orange);
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.recipe-img {
+  min-height: 400px;
+}
+
+#ingredientsList li {
+  margin-bottom: 0.875rem;
+}
+
+@media (min-width: 992px) {
+  .recipe-card {
+    height: 750px;
+  }
+}
+.stats {
+  backdrop-filter: blur(8px);
+}
+.text-orange {
+  color: var(--orange);
+}
+
+.nav-underline {
+  --bs-nav-link-color: #6b7280;
+  --bs-nav-link-hover-color: #111827;
+  --bs-nav-underline-link-active-color: var(--orange);
+}
+
+.soft-box {
+  background: #fff7ed;
+  max-height: 350px;
+}
+.scroll-box {
+  max-height: 350px;
+}
+
+.num {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 0.75rem;
+  background: var(--orange);
+}
+.num-lg {
+  width: 34px;
+  height: 34px;
+}
+
+.btn-gradient {
+  background: linear-gradient(to right, var(--orange), var(--red));
+}
+.btn-gradient:hover {
+  background: linear-gradient(to right, #c2410c, #b91c1c);
+}
+
+#recipeImg {
+  transition: opacity 0.25s;
+}
+#recipeImg.loading {
+  opacity: 0;
+}
+
+.btn-soft {
+  --bs-btn-color: var(--orange);
+  --bs-btn-bg: #ffedd5;
+  --bs-btn-border-color: #ffedd5;
+  --bs-btn-hover-color: var(--orange);
+  --bs-btn-hover-bg: #fed7aa;
+  --bs-btn-hover-border-color: #fed7aa;
+  --bs-btn-active-color: var(--orange);
+  --bs-btn-active-bg: #fed7aa;
+  --bs-btn-active-border-color: #fed7aa;
+  --bs-btn-active-shadow: none;
+}
+.btn-soft:focus,
+.btn-soft:focus-visible {
+  box-shadow: none;
+  outline: 0;
+}
+
+#title {
+  font-size: 2.25rem;
+}
+.nav-underline {
+  --bs-nav-underline-gap: 0;
+}
+.nav-underline .nav-link {
+  padding: 0.75rem 1rem;
+}
+.alert-danger {
+  --bs-alert-bg: #fef2f2;
+  --bs-alert-color: #dc2626;
+  --bs-alert-border-color: #fef2f2;
+}
+.alert-danger b {
+  color: #991b1b;
+}
